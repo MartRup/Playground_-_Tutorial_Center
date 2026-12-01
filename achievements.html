@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Achievements | Playgroup &amp; Tutorial Center</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/tailwind-config.js"></script>
+  <!-- Google Fonts: Fredoka (friendly rounded headings), Nunito (clean readable body), Noto Sans TC (Traditional Chinese) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@500;700;900&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-page="achievements" class="bg-brand-cream text-slate-800 font-sans antialiased selection:bg-brand-yellow selection:text-brand-crimson overflow-x-hidden flex flex-col min-h-screen">
+
+  <!-- HEADER & FULL 10-PAGE NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b-2 border-brand-yellow shadow-sm">
+    <!-- Top Bilingual Ribbon -->
+    <div class="bg-brand-crimson text-white text-xs py-1.5 px-4">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 font-semibold">
+          <span class="inline-block w-2 h-2 rounded-full bg-brand-yellow animate-pulse"></span>
+          <span>Ages 1–5 Playschool &amp; Kindergarten–Elementary Tutorials • Est. 2023</span>
+        </div>
+        <div class="hidden sm:flex items-center gap-4 font-bold text-brand-yellowSoft">
+          <span class="font-tc">優秀兒童輔導中心</span>
+          <span>•</span>
+          <a href="admissions.html" class="hover:underline">Enrollment &amp; Summer Class Open →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Emblem & Title -->
+        <a href="index.html" class="flex items-center gap-3 group text-left focus:outline-none flex-shrink-0">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0 transition-transform duration-300 group-hover:rotate-6 group-hover:scale-105">
+            <img src="logo.png" alt="Playgroup &amp; Tutorial Center Logo" class="w-full h-full object-contain drop-shadow-sm" />
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-base sm:text-lg text-brand-crimson leading-tight">
+              Playgroup &amp; Tutorial Center
+            </span>
+            <span class="font-tc font-bold text-xs sm:text-sm text-brand-olive tracking-widest">
+              優秀兒童輔導中心
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop 10-Page Navigation -->
+        <nav class="hidden xl:flex items-center gap-1 font-bold text-sm text-slate-700" aria-label="Main Navigation">
+          <a href="index.html" data-nav="home" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Home</a>
+          <a href="about.html" data-nav="about" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">About</a>
+          <a href="academics.html" data-nav="academics" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Academics</a>
+          <a href="admissions.html" data-nav="admissions" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Admissions</a>
+          <a href="services.html" data-nav="services" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Services</a>
+          <a href="gallery.html" data-nav="gallery" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Gallery</a>
+          <a href="achievements.html" data-nav="achievements" class="nav-link px-3 py-2 rounded-full transition-colors bg-brand-crimson text-white shadow-sm">Achievements</a>
+          <a href="news.html" data-nav="news" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">News</a>
+          <a href="policies.html" data-nav="policies" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Policies</a>
+          <a href="contact.html" data-nav="contact" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Contact</a>
+        </nav>
+
+        <!-- Tablet Compact Scrollable Strip (lg to xl) -->
+        <nav class="hidden lg:flex xl:hidden items-center gap-1 font-bold text-xs text-slate-700 max-w-xl overflow-x-auto py-1" aria-label="Tablet Navigation">
+          <a href="index.html" data-nav="home" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Home</a>
+          <a href="about.html" data-nav="about" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">About</a>
+          <a href="academics.html" data-nav="academics" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Academics</a>
+          <a href="admissions.html" data-nav="admissions" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Admissions</a>
+          <a href="policies.html" data-nav="policies" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Policies</a>
+          <a href="news.html" data-nav="news" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">News</a>
+          <a href="services.html" data-nav="services" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Services</a>
+          <a href="gallery.html" data-nav="gallery" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Gallery</a>
+          <a href="achievements.html" data-nav="achievements" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors bg-brand-crimson text-white shadow-sm">Achievements</a>
+          <a href="contact.html" data-nav="contact" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Contact</a>
+        </nav>
+
+        <!-- Right CTA & Mobile Menu Button -->
+        <div class="flex items-center gap-2.5">
+          <a href="admissions.html" class="hidden sm:inline-flex items-center gap-1.5 bg-brand-yellow hover:bg-amber-300 text-brand-crimson font-display font-bold text-sm px-4 py-2.5 rounded-full border-2 border-brand-crimson shadow-[0_3px_0_#C62828] active:translate-y-0.5 active:shadow-none transition-all flex-shrink-0">
+            <span>Inquire Now</span>
+          </a>
+
+          <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-brand-warm text-brand-crimson border-2 border-brand-yellow hover:bg-brand-yellow/40 transition-colors cursor-pointer">
+            <svg id="icon-menu-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="icon-menu-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer (All 10 Pages) -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t-2 border-brand-yellow px-4 pt-3 pb-6 shadow-xl">
+      <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400 px-2 mb-2">Explore P&amp;TC Pages</p>
+      <div class="grid grid-cols-2 gap-2">
+        <a href="index.html" data-nav="home" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">🏠 Home</a>
+        <a href="about.html" data-nav="about" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">💛 About Us</a>
+        <a href="academics.html" data-nav="academics" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📚 Academics</a>
+        <a href="admissions.html" data-nav="admissions" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">🎒 Admissions</a>
+        <a href="policies.html" data-nav="policies" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📋 Policies</a>
+        <a href="news.html" data-nav="news" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📰 News</a>
+        <a href="services.html" data-nav="services" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">🧩 Services</a>
+        <a href="gallery.html" data-nav="gallery" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📸 Gallery</a>
+        <a href="achievements.html" data-nav="achievements" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors bg-brand-crimson text-white shadow-sm">🏆 Achievements</a>
+        <a href="contact.html" data-nav="contact" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📞 Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE CONTENT -->
+  <main class="flex-1">
+    <section id="view-achievements" class="view-animate py-12 sm:py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-brand-yellow text-brand-crimson font-extrabold text-xs uppercase tracking-wider mb-3">
+            Celebrating Effort &amp; Growth • 榮譽與成就
+          </span>
+          <h1 class="font-display font-bold text-3xl sm:text-5xl text-slate-900 mb-3">School &amp; Student Achievements</h1>
+          <p class="text-slate-600 text-base">At P&amp;TC, we praise trying, kindness, and persistence—celebrating every milestone from first words to Elementary excellence.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-3xl p-7 border-2 border-brand-yellow shadow-card text-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-brand-crimson font-bold text-xs mb-3">2023 – Present</span>
+            <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Growing From Playgroup to Elementary</h3>
+            <p class="text-sm text-slate-600">Trusted by families who started with us in toddlerhood and stayed as we expanded into Kindergarten and Elementary tutorials.</p>
+          </div>
+          <div class="bg-white rounded-3xl p-7 border-2 border-brand-blue shadow-card text-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-brand-blue font-bold text-xs mb-3">Stage Confidence</span>
+            <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Annual Recognition Day Stars</h3>
+            <p class="text-sm text-slate-600">Every P&amp;TC learner takes the stage with pride, showcasing communication, songs, and joyful confidence.</p>
+          </div>
+          <div class="bg-white rounded-3xl p-7 border-2 border-brand-olive shadow-card text-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-lime-100 text-brand-olive font-bold text-xs mb-3">Smooth Transitions</span>
+            <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Kindergarten &amp; Grade 1 Readiness</h3>
+            <p class="text-sm text-slate-600">Graduates move on to Kindergarten, Grade 1, and higher levels with strong social skills and curiosity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER WITH ALL 10 SITE LINKS -->
+  <footer class="bg-slate-900 text-slate-300 pt-14 pb-10 border-t-4 border-brand-yellow mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+        <!-- Brand Info -->
+        <div class="lg:col-span-5 flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-4">
+          <div class="w-20 h-20 flex-shrink-0">
+            <img src="logo.png" alt="Playgroup &amp; Tutorial Center Logo" class="w-full h-full object-contain drop-shadow-sm" />
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-xl text-brand-yellow">Playgroup &amp; Tutorial Center</h3>
+            <p class="font-tc font-bold text-sm text-brand-oliveLight tracking-widest mt-0.5">優秀兒童輔導中心</p>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Where little learners take their first big steps. Playschool for ages 1 to 5, with tutorials for Kindergarten and Elementary children. Helping children learn through play since 2023.
+            </p>
+          </div>
+        </div>
+
+        <!-- All 10 Site Links -->
+        <div class="lg:col-span-7">
+          <p class="text-xs font-extrabold uppercase tracking-wider text-brand-yellow mb-3 text-center lg:text-left">Site Navigation</p>
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-sm font-semibold text-center lg:text-left">
+            <a href="index.html" class="hover:text-brand-yellow transition-colors">Home</a>
+            <a href="about.html" class="hover:text-brand-yellow transition-colors">About</a>
+            <a href="academics.html" class="hover:text-brand-yellow transition-colors">Academics</a>
+            <a href="admissions.html" class="hover:text-brand-yellow transition-colors">Admissions</a>
+            <a href="policies.html" class="hover:text-brand-yellow transition-colors">Policies</a>
+            <a href="news.html" class="hover:text-brand-yellow transition-colors">News</a>
+            <a href="services.html" class="hover:text-brand-yellow transition-colors">Services</a>
+            <a href="gallery.html" class="hover:text-brand-yellow transition-colors">Gallery</a>
+            <a href="achievements.html" class="text-brand-yellow underline transition-colors">Achievements</a>
+            <a href="contact.html" class="hover:text-brand-yellow transition-colors">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>© 2023–2026 Playgroup &amp; Tutorial Center (優秀兒童輔導中心). Center Administrator: Rachel S. Dy.</p>
+        <p>Where little learners take their first big steps ✨</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

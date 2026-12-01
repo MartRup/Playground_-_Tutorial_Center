@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Playgroup &amp; Tutorial Center | 優秀兒童輔導中心</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/tailwind-config.js"></script>
+  <!-- Google Fonts: Fredoka (friendly rounded headings), Nunito (clean readable body), Noto Sans TC (Traditional Chinese) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@500;700;900&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-page="home" class="bg-brand-cream text-slate-800 font-sans antialiased selection:bg-brand-yellow selection:text-brand-crimson overflow-x-hidden flex flex-col min-h-screen">
+
+  <!-- HEADER & FULL 10-PAGE NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b-2 border-brand-yellow shadow-sm">
+    <!-- Top Bilingual Ribbon -->
+    <div class="bg-brand-crimson text-white text-xs py-1.5 px-4">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 font-semibold">
+          <span class="inline-block w-2 h-2 rounded-full bg-brand-yellow animate-pulse"></span>
+          <span>Ages 1–5 Playschool &amp; Kindergarten–Elementary Tutorials • Est. 2023</span>
+        </div>
+        <div class="hidden sm:flex items-center gap-4 font-bold text-brand-yellowSoft">
+          <span class="font-tc">優秀兒童輔導中心</span>
+          <span>•</span>
+          <a href="admissions.html" class="hover:underline">Enrollment &amp; Summer Class Open →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Emblem & Title -->
+        <a href="index.html" class="flex items-center gap-3 group text-left focus:outline-none flex-shrink-0">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0 transition-transform duration-300 group-hover:rotate-6 group-hover:scale-105">
+            <img src="logo.png" alt="Playgroup &amp; Tutorial Center Logo" class="w-full h-full object-contain drop-shadow-sm" />
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-base sm:text-lg text-brand-crimson leading-tight">
+              Playgroup &amp; Tutorial Center
+            </span>
+            <span class="font-tc font-bold text-xs sm:text-sm text-brand-olive tracking-widest">
+              優秀兒童輔導中心
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop 10-Page Navigation -->
+        <nav class="hidden xl:flex items-center gap-1 font-bold text-sm text-slate-700" aria-label="Main Navigation">
+          <a href="index.html" data-nav="home" class="nav-link px-3 py-2 rounded-full transition-colors bg-brand-crimson text-white shadow-sm">Home</a>
+          <a href="about.html" data-nav="about" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">About</a>
+          <a href="academics.html" data-nav="academics" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Academics</a>
+          <a href="admissions.html" data-nav="admissions" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Admissions</a>
+          <a href="services.html" data-nav="services" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Services</a>
+          <a href="gallery.html" data-nav="gallery" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Gallery</a>
+          <a href="achievements.html" data-nav="achievements" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Achievements</a>
+          <a href="news.html" data-nav="news" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">News</a>
+          <a href="policies.html" data-nav="policies" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Policies</a>
+          <a href="contact.html" data-nav="contact" class="nav-link px-3 py-2 rounded-full transition-colors text-slate-700 hover:bg-brand-warm">Contact</a>
+        </nav>
+
+        <!-- Tablet Compact Scrollable Strip (lg to xl) -->
+        <nav class="hidden lg:flex xl:hidden items-center gap-1 font-bold text-xs text-slate-700 max-w-xl overflow-x-auto py-1" aria-label="Tablet Navigation">
+          <a href="index.html" data-nav="home" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors bg-brand-crimson text-white shadow-sm">Home</a>
+          <a href="about.html" data-nav="about" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">About</a>
+          <a href="academics.html" data-nav="academics" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Academics</a>
+          <a href="admissions.html" data-nav="admissions" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Admissions</a>
+          <a href="policies.html" data-nav="policies" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Policies</a>
+          <a href="news.html" data-nav="news" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">News</a>
+          <a href="services.html" data-nav="services" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Services</a>
+          <a href="gallery.html" data-nav="gallery" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Gallery</a>
+          <a href="achievements.html" data-nav="achievements" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Achievements</a>
+          <a href="contact.html" data-nav="contact" class="nav-link px-2.5 py-1.5 rounded-full whitespace-nowrap transition-colors text-slate-700 hover:bg-brand-warm">Contact</a>
+        </nav>
+
+        <!-- Right CTA & Mobile Menu Button -->
+        <div class="flex items-center gap-2.5">
+          <a href="admissions.html" class="hidden sm:inline-flex items-center gap-1.5 bg-brand-yellow hover:bg-amber-300 text-brand-crimson font-display font-bold text-sm px-4 py-2.5 rounded-full border-2 border-brand-crimson shadow-[0_3px_0_#C62828] active:translate-y-0.5 active:shadow-none transition-all flex-shrink-0">
+            <span>Inquire Now</span>
+          </a>
+
+          <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-brand-warm text-brand-crimson border-2 border-brand-yellow hover:bg-brand-yellow/40 transition-colors cursor-pointer">
+            <svg id="icon-menu-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="icon-menu-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer (All 10 Pages) -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t-2 border-brand-yellow px-4 pt-3 pb-6 shadow-xl">
+      <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400 px-2 mb-2">Explore P&amp;TC Pages</p>
+      <div class="grid grid-cols-2 gap-2">
+        <a href="index.html" data-nav="home" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors bg-brand-crimson text-white shadow-sm">🏠 Home</a>
+        <a href="about.html" data-nav="about" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">💛 About Us</a>
+        <a href="academics.html" data-nav="academics" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📚 Academics</a>
+        <a href="admissions.html" data-nav="admissions" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">🎒 Admissions</a>
+        <a href="policies.html" data-nav="policies" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📋 Policies</a>
+        <a href="news.html" data-nav="news" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📰 News</a>
+        <a href="services.html" data-nav="services" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">🧩 Services</a>
+        <a href="gallery.html" data-nav="gallery" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📸 Gallery</a>
+        <a href="achievements.html" data-nav="achievements" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">🏆 Achievements</a>
+        <a href="contact.html" data-nav="contact" class="nav-link text-left px-3.5 py-2.5 rounded-xl font-bold text-sm transition-colors text-slate-700 hover:bg-brand-warm">📞 Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE CONTENT -->
+  <main class="flex-1">
+    <section id="view-home" class="view-animate">
+      
+      <!-- Hero Section -->
+      <div class="relative bg-gradient-to-b from-brand-warm via-amber-50/70 to-brand-cream pt-10 pb-20 sm:pt-14 sm:pb-28 overflow-hidden">
+        <!-- Decorative Soft Circles -->
+        <div class="absolute top-10 left-8 w-28 h-28 rounded-full bg-brand-yellow/25 blur-2xl pointer-events-none"></div>
+        <div class="absolute bottom-20 right-10 w-44 h-44 rounded-full bg-brand-blue/10 blur-2xl pointer-events-none"></div>
+        <div class="absolute top-1/3 right-1/4 w-20 h-20 rounded-full bg-brand-olive/15 blur-xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            <!-- Left Hero Text -->
+            <div class="lg:col-span-7 text-center lg:text-left space-y-5">
+              <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 bg-white px-4 py-2 rounded-full border-2 border-brand-yellow shadow-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-olive"></span>
+                <span class="text-xs sm:text-sm font-extrabold text-brand-crimson uppercase tracking-wider">Helping Children Learn Through Play Since 2023</span>
+                <span class="text-slate-300">|</span>
+                <span class="font-tc font-bold text-xs sm:text-sm text-brand-blue">優秀兒童輔導中心</span>
+              </div>
+
+              <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl text-slate-900 leading-[1.12]">
+                Playgroup &amp; <span class="text-brand-crimson">Tutorial Center</span>
+              </h1>
+
+              <p class="font-display font-semibold text-xl sm:text-2xl text-brand-blue">
+                “Where little learners take their first big steps.”
+              </p>
+
+              <p class="text-base sm:text-lg text-slate-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-semibold">
+                Playgroup &amp; Tutorial Center is a playschool for ages 1 to 5, with tutorials for Kindergarten and Elementary children. We have been helping children learn through play since 2023.
+              </p>
+
+              <!-- CTA Buttons -->
+              <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+                <a href="academics.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-brand-crimson hover:bg-brand-crimsonDark text-white font-display font-bold text-base sm:text-lg px-7 py-4 rounded-full shadow-[0_5px_0_#7F1D1D] hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none transition-all">
+                  <span>Explore Programs</span>
+                  <svg class="w-5 h-5 text-brand-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                </a>
+
+                <a href="admissions.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-yellow hover:bg-amber-300 text-brand-crimson font-display font-bold text-base sm:text-lg px-7 py-4 rounded-full border-2 border-brand-crimson shadow-[0_4px_0_#C62828] hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none transition-all">
+                  <span>Admissions &amp; Inquiry</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Hero Emblem & Quick Snapshot -->
+            <div class="lg:col-span-5">
+              <div class="relative mx-auto max-w-md">
+                <div class="absolute -inset-3 bg-gradient-to-tr from-brand-yellow via-amber-300 to-brand-crimson/85 rounded-[2.25rem] rotate-2"></div>
+                <div class="relative bg-white rounded-[2rem] p-6 sm:p-8 border-2 border-brand-yellow shadow-playful text-center">
+                  <div class="w-36 h-36 sm:w-44 sm:h-44 mx-auto mb-3 drop-shadow-md hover:scale-105 transition-transform">
+                    <img src="logo.png" alt="Playgroup &amp; Tutorial Center Logo" class="w-full h-full object-contain" />
+                  </div>
+                  <h2 class="font-display font-bold text-xl text-slate-900">Playgroup &amp; Tutorial Center</h2>
+                  <p class="font-tc font-bold text-sm text-brand-olive mb-4">優秀兒童輔導中心 • Founded 2023</p>
+                  
+                  <div class="grid grid-cols-3 gap-2.5 pt-4 border-t border-dashed border-amber-200 text-center">
+                    <div class="bg-amber-50 rounded-2xl p-2.5 border border-amber-200">
+                      <span class="block font-display font-bold text-lg text-brand-crimson">Ages 1–5</span>
+                      <span class="text-xs font-bold text-slate-600">Playschool</span>
+                    </div>
+                    <div class="bg-blue-50 rounded-2xl p-2.5 border border-blue-200">
+                      <span class="block font-display font-bold text-lg text-brand-blue">K–Elem</span>
+                      <span class="text-xs font-bold text-slate-600">Tutorials</span>
+                    </div>
+                    <div class="bg-lime-50 rounded-2xl p-2.5 border border-lime-300">
+                      <span class="block font-display font-bold text-lg text-brand-olive">5 Staff</span>
+                      <span class="text-xs font-bold text-slate-600">Licensed</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+          <svg class="relative block w-full h-10 sm:h-14" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#FFFFFF"></path>
+          </svg>
+        </div>
+      </div>
+
+      <!-- A Welcome from our Center Administrator -->
+      <div class="py-14 sm:py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-brand-cream rounded-[2.25rem] border-2 border-brand-yellow p-6 sm:p-10 lg:p-12 shadow-playful relative overflow-hidden">
+            <!-- Corner Accent -->
+            <div class="absolute top-0 right-0 w-32 h-32 bg-brand-yellow/25 rounded-bl-full pointer-events-none"></div>
+
+            <div class="flex flex-col md:flex-row gap-8 items-start">
+              <!-- Administrator Badge Column -->
+              <div class="md:w-1/3 flex flex-col items-center text-center bg-white p-6 rounded-3xl border-2 border-amber-200 shadow-card w-full">
+                <div class="w-24 h-24 rounded-full bg-gradient-to-br from-brand-crimson to-amber-600 text-white font-display font-bold text-3xl flex items-center justify-center shadow-md mb-4 border-4 border-brand-yellow">
+                  RD
+                </div>
+                <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-brand-crimson font-extrabold text-xs uppercase tracking-wider mb-1.5">
+                  Founder &amp; Leader
+                </span>
+                <h3 class="font-display font-bold text-xl text-slate-900">Rachel S. Dy</h3>
+                <p class="text-sm font-bold text-brand-blue">Center Administrator</p>
+                <p class="text-xs text-slate-500 mt-2">Licensed Teacher, Mother &amp; Lifelong Learner</p>
+                <a href="about.html" class="mt-4 text-xs font-extrabold text-brand-crimson hover:underline">
+                  Read Our Founding Story →
+                </a>
+              </div>
+
+              <!-- Authentic Welcome Letter -->
+              <div class="md:w-2/3 space-y-4">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-brand-blue font-extrabold text-xs uppercase tracking-wider">
+                  Welcome Message
+                </span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">
+                  A welcome from our Center Administrator
+                </h2>
+                <p class="font-bold text-brand-crimson text-base sm:text-lg">
+                  Dear parents and guardians, welcome to Playgroup &amp; Tutorial Center.
+                </p>
+                <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+                  We know that choosing a playschool for your little one is a big decision. The first years of life shape how a child feels about learning, about other people, and about themselves. That is why we have built a place where children feel safe, noticed, and free to be curious. Above all, we help children communicate with confidence and learn to socialize with others, the two skills that open every door.
+                </p>
+
+                <!-- Highlighted Callout Quote -->
+                <blockquote class="bg-white border-l-4 border-brand-crimson p-4 sm:p-5 rounded-r-2xl shadow-sm text-slate-800 font-bold text-sm sm:text-base leading-relaxed">
+                  “Here, a messy art table is a science lesson, a story circle is a language class, and a game of sharing blocks is practice for life. Our teachers know each child by name, by interests, and by the way they like to be comforted. We work with you, because you know your child best and we learn from you every day.”
+                </blockquote>
+
+                <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+                  Thank you for trusting us with your child. We can’t wait to take these little steps together.
+                </p>
+
+                <div class="pt-2">
+                  <p class="text-sm text-slate-500 italic">With warm regards,</p>
+                  <p class="font-display font-bold text-lg text-brand-crimson">Rachel S. Dy</p>
+                  <p class="text-xs font-extrabold uppercase tracking-wider text-slate-600">Center Administrator</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vision & Mission Section -->
+      <div class="py-14 sm:py-20 bg-brand-warm border-y-2 border-amber-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-brand-yellow text-brand-crimson font-extrabold text-xs uppercase tracking-wider mb-3">
+              Our Guiding Purpose
+            </span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900">
+              Vision &amp; Mission
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Vision Card -->
+            <div class="bg-white rounded-3xl p-7 sm:p-9 border-2 border-brand-blue shadow-card flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-3.5 mb-5">
+                  <div class="w-12 h-12 rounded-2xl bg-brand-blue text-white flex items-center justify-center shadow-sm">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                  </div>
+                  <div>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">Looking Ahead</span>
+                    <h3 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">Vision</h3>
+                  </div>
+                </div>
+                <p class="text-slate-700 text-base sm:text-lg leading-relaxed font-semibold">
+                  We envision a generation of children who grow up confident in who they are, kind to the people around them, and curious about the world. We want every P&amp;TC child to carry a lifelong love of learning, and to see school as a place where they belong.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-blue-100 flex items-center gap-2 text-xs font-extrabold text-brand-blue uppercase tracking-wider">
+                <span>Confident</span> • <span>Kind</span> • <span>Curious</span> • <span>Belonging</span>
+              </div>
+            </div>
+
+            <!-- Mission Card -->
+            <div class="bg-white rounded-3xl p-7 sm:p-9 border-2 border-brand-crimson shadow-card">
+              <div class="flex items-center gap-3.5 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-brand-crimson text-white flex items-center justify-center shadow-sm">
+                  <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-brand-crimson">Our Daily Commitment</span>
+                  <h3 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">Mission</h3>
+                </div>
+              </div>
+              <p class="text-slate-700 text-base leading-relaxed font-semibold mb-5">
+                Playgroup &amp; Tutorial Center exists to give every child, from age 1 through Elementary, a safe, joyful, and stimulating place to play, learn, and grow.
+              </p>
+              <ul class="space-y-2.5 text-sm sm:text-base text-slate-700 font-semibold">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-brand-yellow text-brand-crimson font-extrabold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">✓</span>
+                  <span>Teach through play, exploration, and meaningful routines</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-brand-yellow text-brand-crimson font-extrabold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">✓</span>
+                  <span>Support each child’s own pace and strengths</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-brand-yellow text-brand-crimson font-extrabold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">✓</span>
+                  <span>Partner with families as co-educators</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-brand-yellow text-brand-crimson font-extrabold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">✓</span>
+                  <span>Hire, train, and care for teachers who love children</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Goals (6 Colorful Interactive Cards) & Objectives Checklist -->
+      <div class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+          
+          <!-- Goals -->
+          <div>
+            <div class="text-center max-w-3xl mx-auto mb-12">
+              <span class="inline-block px-4 py-1.5 rounded-full bg-lime-100 text-brand-olive font-extrabold text-xs uppercase tracking-wider mb-3">
+                Annual Child Development Outcomes
+              </span>
+              <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900 mb-3">Goals</h2>
+              <p class="text-slate-600 text-base sm:text-lg font-semibold">
+                Each year, we aim to help every child:
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <!-- Goal 1: Communicate -->
+              <div class="group bg-red-50/50 hover:bg-white rounded-3xl p-6 border-2 border-red-200 hover:border-brand-crimson shadow-card hover:shadow-playful transition-all duration-300">
+                <div class="w-12 h-12 rounded-2xl bg-brand-crimson text-white flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-brand-crimson mb-2">Communicate</h3>
+                <p class="text-slate-700 text-sm sm:text-base font-semibold">
+                  Grow vocabulary, listening, early reading, and writing.
+                </p>
+              </div>
+
+              <!-- Goal 2: Think -->
+              <div class="group bg-blue-50/50 hover:bg-white rounded-3xl p-6 border-2 border-blue-200 hover:border-brand-blue shadow-card hover:shadow-playful transition-all duration-300">
+                <div class="w-12 h-12 rounded-2xl bg-brand-blue text-white flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-brand-blue mb-2">Think</h3>
+                <p class="text-slate-700 text-sm sm:text-base font-semibold">
+                  Build number sense, problem-solving, and curiosity about science and nature.
+                </p>
+              </div>
+
+              <!-- Goal 3: Move -->
+              <div class="group bg-amber-50/70 hover:bg-white rounded-3xl p-6 border-2 border-amber-200 hover:border-brand-yellow shadow-card hover:shadow-playful transition-all duration-300">
+                <div class="w-12 h-12 rounded-2xl bg-brand-yellow text-brand-crimson flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-amber-700 mb-2">Move</h3>
+                <p class="text-slate-700 text-sm sm:text-base font-semibold">
+                  Strengthen fine and gross motor skills through active play.
+                </p>
+              </div>
+
+              <!-- Goal 4: Connect -->
+              <div class="group bg-lime-50/60 hover:bg-white rounded-3xl p-6 border-2 border-lime-300 hover:border-brand-olive shadow-card hover:shadow-playful transition-all duration-300">
+                <div class="w-12 h-12 rounded-2xl bg-brand-olive text-white flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-brand-olive mb-2">Connect</h3>
+                <p class="text-slate-700 text-sm sm:text-base font-semibold">
+                  Learn to share, take turns, express feelings, and make friends.
+                </p>
+              </div>
+
+              <!-- Goal 5: Grow in confidence -->
+              <div class="group bg-purple-50/50 hover:bg-white rounded-3xl p-6 border-2 border-purple-200 hover:border-purple-600 shadow-card hover:shadow-playful transition-all duration-300">
+                <div class="w-12 h-12 rounded-2xl bg-purple-600 text-white flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-purple-700 mb-2">Grow in confidence</h3>
+                <p class="text-slate-700 text-sm sm:text-base font-semibold">
+                  Try new things and feel proud of effort.
+                </p>
+              </div>
+
+              <!-- Goal 6: Be ready -->
+              <div class="group bg-teal-50/50 hover:bg-white rounded-3xl p-6 border-2 border-teal-200 hover:border-teal-600 shadow-card hover:shadow-playful transition-all duration-300">
+                <div class="w-12 h-12 rounded-2xl bg-teal-600 text-white flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-teal-700 mb-2">Be ready</h3>
+                <p class="text-slate-700 text-sm sm:text-base font-semibold">
+                  Move on to Kindergarten, Grade 1, or the next level with ease.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Objectives Checklist (7 Exact Commitments) -->
+          <div class="bg-brand-cream rounded-[2rem] p-7 sm:p-10 border-2 border-brand-olive/40 shadow-card">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-6 border-b border-amber-200">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-olive">How We Achieve Our Goals</span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">Objectives</h2>
+                <p class="text-sm sm:text-base text-slate-600 font-semibold mt-1">To reach these goals, we commit to:</p>
+              </div>
+              <span class="self-start md:self-center px-4 py-1.5 rounded-full bg-brand-olive text-white font-display font-bold text-xs sm:text-sm">
+                7 Core Commitments
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-amber-200">
+                <span class="w-7 h-7 rounded-full bg-brand-crimson text-white font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">1</span>
+                <p class="text-sm sm:text-base font-bold text-slate-800">Keeping classes small so every child gets attention</p>
+              </div>
+              <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-amber-200">
+                <span class="w-7 h-7 rounded-full bg-brand-blue text-white font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">2</span>
+                <p class="text-sm sm:text-base font-bold text-slate-800">Planning lessons around play, music, art, movement, and stories</p>
+              </div>
+              <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-amber-200">
+                <span class="w-7 h-7 rounded-full bg-brand-olive text-white font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">3</span>
+                <p class="text-sm sm:text-base font-bold text-slate-800">Providing tutorial support that matches each learner’s school lessons</p>
+              </div>
+              <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-amber-200">
+                <span class="w-7 h-7 rounded-full bg-brand-yellow text-brand-crimson font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">4</span>
+                <p class="text-sm sm:text-base font-bold text-slate-800">Sharing progress with parents through regular updates and meetings</p>
+              </div>
+              <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-amber-200">
+                <span class="w-7 h-7 rounded-full bg-brand-crimson text-white font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">5</span>
+                <p class="text-sm sm:text-base font-bold text-slate-800">Keeping a clean, safe, child-friendly space with trained, caring staff</p>
+              </div>
+              <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-amber-200">
+                <span class="w-7 h-7 rounded-full bg-brand-blue text-white font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">6</span>
+                <p class="text-sm sm:text-base font-bold text-slate-800">Training teachers in early childhood care every year</p>
+              </div>
+              <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-amber-200 md:col-span-2">
+                <span class="w-7 h-7 rounded-full bg-brand-olive text-white font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">7</span>
+                <p class="text-sm sm:text-base font-bold text-slate-800">Welcoming feedback from families and acting on it</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Campus Moments / Highlights Strip (4 Cards with Exact Captions) -->
+      <div class="py-16 sm:py-20 bg-gradient-to-b from-amber-50/80 to-brand-cream border-t border-amber-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-red-100 text-brand-crimson font-extrabold text-xs uppercase tracking-wider mb-3">
+              Life at Playgroup &amp; Tutorial Center
+            </span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900">
+              Cherished Moments &amp; Celebrations
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Moment 1: Birthday Celebrations -->
+            <div class="bg-white rounded-3xl overflow-hidden border-2 border-amber-200 shadow-card hover:shadow-playful transition-all flex flex-col">
+              <div class="h-44 bg-gradient-to-br from-brand-yellow/40 via-amber-100 to-rose-100 flex flex-col items-center justify-center p-4">
+                <!-- Custom Cake SVG -->
+                <svg class="w-20 h-20 drop-shadow-sm" viewBox="0 0 80 80">
+                  <rect x="16" y="42" width="48" height="24" rx="6" fill="#C62828"/>
+                  <path d="M16,48 Q24,54 32,48 T48,48 T64,48 L64,42 L16,42 Z" fill="#FFFDF7"/>
+                  <rect x="26" y="28" width="28" height="14" rx="4" fill="#FFD600"/>
+                  <rect x="38" y="16" width="4" height="12" rx="2" fill="#1565C0"/>
+                  <path d="M40,8 Q44,13 40,16 Q36,13 40,8 Z" fill="#FF6F00"/>
+                </svg>
+                <span class="mt-2 px-3 py-0.5 rounded-full bg-white/90 text-brand-crimson font-extrabold text-xs">Birthday Celebrations</span>
+              </div>
+              <div class="p-5 flex-1 flex items-center">
+                <p class="text-slate-700 text-sm font-bold leading-relaxed">
+                  “We love celebrating each child's special day with our Playgroup family.”
+                </p>
+              </div>
+            </div>
+
+            <!-- Moment 2: Summer Class -->
+            <div class="bg-white rounded-3xl overflow-hidden border-2 border-blue-200 shadow-card hover:shadow-playful transition-all flex flex-col">
+              <div class="h-44 bg-gradient-to-br from-sky-100 via-blue-100 to-amber-100 flex flex-col items-center justify-center p-4">
+                <!-- Custom Sun & Palette SVG -->
+                <svg class="w-20 h-20 drop-shadow-sm" viewBox="0 0 80 80">
+                  <circle cx="40" cy="40" r="18" fill="#FFD600" stroke="#F59E0B" stroke-width="2"/>
+                  <g stroke="#F59E0B" stroke-width="3" stroke-linecap="round">
+                    <line x1="40" y1="10" x2="40" y2="16"/><line x1="40" y1="64" x2="40" y2="70"/>
+                    <line x1="10" y1="40" x2="16" y2="40"/><line x1="64" y1="40" x2="70" y2="40"/>
+                    <line x1="19" y1="19" x2="23" y2="23"/><line x1="57" y1="57" x2="61" y2="61"/>
+                    <line x1="61" y1="19" x2="57" y2="23"/><line x1="23" y1="57" x2="19" y2="61"/>
+                  </g>
+                  <circle cx="34" cy="37" r="2.2" fill="#1E293B"/>
+                  <circle cx="46" cy="37" r="2.2" fill="#1E293B"/>
+                  <path d="M35,44 Q40,49 45,44" stroke="#C62828" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <span class="mt-2 px-3 py-0.5 rounded-full bg-white/90 text-brand-blue font-extrabold text-xs">Summer Class</span>
+              </div>
+              <div class="p-5 flex-1 flex items-center">
+                <p class="text-slate-700 text-sm font-bold leading-relaxed">
+                  “Our summer class is a season of play, art, and learning with new friends.”
+                </p>
+              </div>
+            </div>
+
+            <!-- Moment 3: Recognition Day -->
+            <div class="bg-white rounded-3xl overflow-hidden border-2 border-red-200 shadow-card hover:shadow-playful transition-all flex flex-col">
+              <div class="h-44 bg-gradient-to-br from-red-100 via-amber-100 to-yellow-100 flex flex-col items-center justify-center p-4">
+                <!-- Custom Star & Medal SVG -->
+                <svg class="w-20 h-20 drop-shadow-sm" viewBox="0 0 80 80">
+                  <polygon points="40,10 48,28 68,30 53,43 57,63 40,53 23,63 27,43 12,30 32,28" fill="#FFD600" stroke="#C62828" stroke-width="2.5" stroke-linejoin="round"/>
+                  <circle cx="40" cy="39" r="9" fill="#C62828"/>
+                  <path d="M36,39 L39,42 L45,36" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="mt-2 px-3 py-0.5 rounded-full bg-white/90 text-brand-crimson font-extrabold text-xs">Recognition Day</span>
+              </div>
+              <div class="p-5 flex-1 flex items-center">
+                <p class="text-slate-700 text-sm font-bold leading-relaxed">
+                  “Shining on stage! Our little stars sang with confidence and joy on Recognition Day.”
+                </p>
+              </div>
+            </div>
+
+            <!-- Moment 4: Cultural / United Nations Day -->
+            <div class="bg-white rounded-3xl overflow-hidden border-2 border-lime-300 shadow-card hover:shadow-playful transition-all flex flex-col">
+              <div class="h-44 bg-gradient-to-br from-lime-100 via-emerald-100 to-blue-100 flex flex-col items-center justify-center p-4">
+                <!-- Custom Globe & Hearts SVG -->
+                <svg class="w-20 h-20 drop-shadow-sm" viewBox="0 0 80 80">
+                  <circle cx="40" cy="42" r="22" fill="#1565C0"/>
+                  <path d="M26,34 Q34,28 38,36 T48,32 Q55,36 52,46 Q44,54 36,48 Q28,46 26,34 Z" fill="#689F38"/>
+                  <path d="M40,12 C37,8 31,10 31,15 C31,20 40,25 40,25 C40,25 49,20 49,15 C49,10 43,8 40,12 Z" fill="#C62828"/>
+                </svg>
+                <span class="mt-2 px-3 py-0.5 rounded-full bg-white/90 text-brand-olive font-extrabold text-xs">Cultural Celebration</span>
+              </div>
+              <div class="p-5 flex-1 flex items-center">
+                <p class="text-slate-700 text-sm font-bold leading-relaxed">
+                  “One world, many friends. We dressed up, shared cultures, and learned that kindness speaks every language.”
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-10">
+            <a href="gallery.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-brand-yellow/30 text-brand-blue font-display font-bold border-2 border-brand-blue transition">
+              <span>View Full Campus Gallery</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- FOOTER WITH ALL 10 SITE LINKS -->
+  <footer class="bg-slate-900 text-slate-300 pt-14 pb-10 border-t-4 border-brand-yellow mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+        <!-- Brand Info -->
+        <div class="lg:col-span-5 flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-4">
+          <div class="w-20 h-20 flex-shrink-0">
+            <img src="logo.png" alt="Playgroup &amp; Tutorial Center Logo" class="w-full h-full object-contain drop-shadow-sm" />
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-xl text-brand-yellow">Playgroup &amp; Tutorial Center</h3>
+            <p class="font-tc font-bold text-sm text-brand-oliveLight tracking-widest mt-0.5">優秀兒童輔導中心</p>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Where little learners take their first big steps. Playschool for ages 1 to 5, with tutorials for Kindergarten and Elementary children. Helping children learn through play since 2023.
+            </p>
+          </div>
+        </div>
+
+        <!-- All 10 Site Links -->
+        <div class="lg:col-span-7">
+          <p class="text-xs font-extrabold uppercase tracking-wider text-brand-yellow mb-3 text-center lg:text-left">Site Navigation</p>
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-sm font-semibold text-center lg:text-left">
+            <a href="index.html" class="text-brand-yellow underline transition-colors">Home</a>
+            <a href="about.html" class="hover:text-brand-yellow transition-colors">About</a>
+            <a href="academics.html" class="hover:text-brand-yellow transition-colors">Academics</a>
+            <a href="admissions.html" class="hover:text-brand-yellow transition-colors">Admissions</a>
+            <a href="policies.html" class="hover:text-brand-yellow transition-colors">Policies</a>
+            <a href="news.html" class="hover:text-brand-yellow transition-colors">News</a>
+            <a href="services.html" class="hover:text-brand-yellow transition-colors">Services</a>
+            <a href="gallery.html" class="hover:text-brand-yellow transition-colors">Gallery</a>
+            <a href="achievements.html" class="hover:text-brand-yellow transition-colors">Achievements</a>
+            <a href="contact.html" class="hover:text-brand-yellow transition-colors">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>© 2023–2026 Playgroup &amp; Tutorial Center (優秀兒童輔導中心). Center Administrator: Rachel S. Dy.</p>
+        <p>Where little learners take their first big steps ✨</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
